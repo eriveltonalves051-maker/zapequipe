@@ -1,5 +1,4 @@
-
-```react
+react
 import React, { useState, useEffect, useRef } from 'react';
 import {
   MessageSquare, Users, BarChart3, CreditCard, Shield, Settings, LogOut,
@@ -1880,4 +1879,3 @@ export default function App() {
     </div>
   );
 }
-```
